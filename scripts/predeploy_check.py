@@ -3,6 +3,7 @@
 
 Usage: python3 scripts/predeploy_check.py --preview-url https://<version>-verity-works-site.<account>.workers.dev
 Use --local-only while editing; it does not qualify a release for deployment.
+Unauthenticated 401 checks do not establish source privacy or password strength.
 """
 
 import argparse
@@ -174,7 +175,7 @@ def main():
         for error in errors:
             print("FAIL:", error)
         return 1
-    print("PASS: client work, images, and styles" + ("; preview gates; clean GitHub main" if args.preview_url else " (local only)"))
+    print("PASS: client work, images, and styles" + ("; preview returned 401 on protected routes; clean GitHub main" if args.preview_url else " (local only)"))
     return 0
 
 
