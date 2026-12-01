@@ -1795,6 +1795,28 @@ summary:focus-visible {
 .clarity-services h3 { grid-column: 2; font-size: clamp(2.8rem, 5vw, 5.4rem); letter-spacing: -.055em; margin: 0 0 1.5rem; max-width: 12ch; }
 .clarity-services article > p:not(.service-number) { grid-column: 2; max-width: 48ch; color: var(--muted); margin: 0 0 2rem; font-size: 1.08rem; }
 .clarity-services .text-link { grid-column: 2; justify-self: start; font-size: .95rem; }
+.clarity-page .work-section { background: #152531; padding-block: clamp(4rem, 7vw, 7rem); }
+.work-heading { display: grid; grid-template-columns: 1fr minmax(16rem, .65fr); gap: 1rem 4rem; align-items: end; margin-bottom: clamp(2rem, 4vw, 3.5rem); }
+.work-heading .eyebrow { grid-column: 1 / -1; margin-bottom: 0; }
+.work-heading .section-lead { margin: 0; max-width: 34ch; }
+.work-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1rem, 2vw, 1.6rem); }
+.featured-work { display: flex; flex-direction: column; align-items: stretch; min-width: 0; border-top: 1px solid #3b5360; border-bottom: 1px solid #3b5360; padding-block: clamp(1.25rem, 2.5vw, 2rem); }
+.featured-work-visual { position: relative; display: block; overflow: hidden; aspect-ratio: 16 / 9; border: 1px solid #42606c; background: #1e2d34; }
+.featured-work-visual:focus-visible { outline: 3px solid #a2d6e5; outline-offset: 4px; }
+.featured-work-site { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform 250ms ease; }
+.featured-work-visual:hover .featured-work-site { transform: scale(1.025); }
+.featured-work-mark { position: absolute; right: 1rem; bottom: 1rem; display: grid; place-items: center; width: clamp(3.75rem, 5vw, 4.5rem); aspect-ratio: 1; padding: .4rem; background: #f2e9d9; box-shadow: 0 8px 28px rgba(0, 0, 0, .25); }
+.featured-work-mark img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.featured-work-mark--lowd { padding: 0; background: #08080b; }
+.featured-work-details { display: flex; flex: 1; flex-direction: column; align-items: flex-start; justify-content: space-between; gap: 1.4rem; padding-top: 1.35rem; }
+.featured-work-details .service-number { margin: 0; }
+.featured-work-details h3 { margin: .65rem 0 .8rem; font-size: clamp(1.8rem, 2.4vw, 2.55rem); line-height: 1.08; letter-spacing: -.05em; }
+.featured-work-details p:not(.service-number) { max-width: 43ch; margin: 0; color: var(--muted); font-size: .98rem; }
+.featured-work-details .text-link { margin-top: auto; font-size: .95rem; }
+.work-next { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem 2rem; margin-top: 1.5rem; }
+.work-next p { margin: 0; color: var(--muted); font-size: .94rem; }
+.work-next strong { color: var(--text); font-weight: 600; }
+.work-next .text-link { flex: 0 0 auto; font-size: .94rem; }
 .about-layout, .faq-layout { min-height: 70vh; display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); align-items: center; gap: 5rem; }
 .about-layout > div > .text-link { margin-top: 1.4rem; }
 .about-copy > .section-lead { margin-top: 0; }
@@ -1823,6 +1845,10 @@ summary:focus-visible {
  .about-layout, .faq-layout, .section-intro { gap: 2.5rem; }
  .clarity-services { gap: 1.5rem; }
  .clarity-services h3 { font-size: clamp(2.2rem, 6vw, 4rem); }
+ .work-gallery { grid-template-columns: 1fr; gap: 1.5rem; }
+ .featured-work { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); align-items: center; gap: clamp(2rem, 5vw, 4rem); }
+ .featured-work-details { padding-top: 0; }
+ .featured-work-details h3 { font-size: clamp(2.2rem, 3.5vw, 3.3rem); }
  .clarity-page .contact-shell { gap: 2rem; padding: 2rem; }
 }
 @media (max-width: 760px) {
@@ -1853,6 +1879,12 @@ summary:focus-visible {
  .clarity-services article { min-height: auto; display: block; padding-block: 4rem; }
  .clarity-services .service-number { position: static; margin-bottom: 1rem; }
  .clarity-services h3 { font-size: clamp(2.4rem, 12vw, 3.5rem); max-width: 11ch; }
+ .work-heading { grid-template-columns: 1fr; }
+ .work-heading .eyebrow { grid-column: 1; }
+ .featured-work { grid-template-columns: 1fr; gap: 1.3rem; }
+ .featured-work-details { gap: 1rem; }
+ .featured-work-mark { width: 4.5rem; padding: .35rem; }
+ .work-next { align-items: flex-start; flex-direction: column; }
  .section-intro, .about-layout, .faq-layout { min-height: auto; }
  .chapter-nav { display: none; }
  .clarity-page .contact-shell { grid-template-columns: minmax(0,1fr); padding: 1.5rem; }
